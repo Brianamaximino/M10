@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Essay on Shiny Live",
+    "section": "",
+    "text": "What is Shinylive?\nShinylive is a way to run Shiny apps directly in a web browser without needing a separate server.\n\n\nHow Shinylive is Different\nA traditional Shiny app runs on a server, while Shinylive runs in the browser.\n\n\nPros of Shinylive\nShinylive is easier to publish, easier to share, and works well for simple class projects.\n\n\nCons of Shinylive\nIt may not work as well for large or more complex apps. Some features work better in traditional Shiny apps.\n\n\nShiny vs Shinylive\nTraditional Shiny is better for more complex apps, but Shinylive is easier for simple sharing and website publishing.\n\n\nConclusion\nShinylive is a helpful tool for making lightweight interactive apps that run directly in the browser."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "My name is Briana Maximino. I am a Business Administration student with a concentration in Marketing Management at Cal Poly Pomona.\n\n\n\nMy career goal is to work in marketing, especially in brand strategy, digital marketing, or sports marketing.\n\n\n\n\nCommunication\nTeamwork\nOrganization\nMarketing strategy\nData visualization\nQuarto\nR\n\n\n\n\nCalifornia State Polytechnic University, Pomona\nB.S. in Business Administration\nConcentration in Marketing Management"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Welcome",
+    "section": "",
+    "text": "My name is Briana Maximino. I am a Business Administration student with a concentration in Marketing Management at Cal Poly Pomona."
+  },
+  {
+    "objectID": "index.html#career-aspiration",
+    "href": "index.html#career-aspiration",
+    "title": "Welcome",
+    "section": "",
+    "text": "My career goal is to work in marketing, especially in brand strategy, digital marketing, or sports marketing."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Welcome",
+    "section": "",
+    "text": "Communication\nTeamwork\nOrganization\nMarketing strategy\nData visualization\nQuarto\nR"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Welcome",
+    "section": "",
+    "text": "California State Polytechnic University, Pomona\nB.S. in Business Administration\nConcentration in Marketing Management"
+  },
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "What is Shiny?\nShiny is an R package that helps people build interactive web apps using R. It lets users interact with data through buttons, menus, sliders, tables, and graphs.\n\n\nHow Shiny Works\nA Shiny app has two main parts. The first part is the user interface, which is what the user sees. The second part is the server, which does the work behind the scenes and updates the results.\n\n\nWhy Shiny is Useful\nShiny is useful because it turns regular data analysis into something interactive. Instead of only looking at one graph, users can explore the data by changing options and seeing new results right away.\n\n\nBenefits of Shiny\nShiny is interactive, easy to build with R, and useful for dashboards, reports, and data exploration.\n\n\nChallenges of Shiny\nA traditional Shiny app usually needs a server to run. This can make publishing and sharing a little harder.\n\n\nConclusion\nOverall, Shiny is a strong tool for building interactive apps in R and sharing data in a more engaging way."
+  }
+]
