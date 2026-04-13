@@ -1,0 +1,37 @@
+---
+title: "Dashboard"
+format: 
+  dashboard:
+    orientation: rows
+---
+
+# Dashboard
+
+This dashboard shows a simple example using the mtcars dataset.
+
+## Row
+
+### Scatter Plot
+
+```{r}
+library(ggplot2)
+
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+  geom_point() +
+  labs(
+    title = "Car Weight vs Miles Per Gallon",
+    x = "Weight",
+    y = "Miles Per Gallon"
+  )
+```
+
+```{r}
+ggplot(mtcars, aes(x = factor(cyl))) +
+  geom_bar() +
+  labs(
+    title = "Number of Cars by Cylinders",
+    x = "Cylinders",
+    y = "Count"
+  )
+```
+

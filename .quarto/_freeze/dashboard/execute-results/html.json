@@ -1,0 +1,17 @@
+{
+  "hash": "0b8e98ffc27829a034eef3c2317143b7",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Dashboard\"\nformat: \n  dashboard:\n    orientation: rows\n---\n\n# Dashboard\n\nThis dashboard shows a simple example using the mtcars dataset.\n\n## Row\n\n### Scatter Plot\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-1-1.png){width=768}\n:::\n:::\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![](dashboard_files/figure-html/unnamed-chunk-2-1.png){width=768}\n:::\n:::\n\n\n",
+    "supporting": [
+      "dashboard_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

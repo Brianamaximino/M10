@@ -1,0 +1,31 @@
+---
+title: ""
+---
+
+# Welcome
+
+## About Me
+
+![](images/myphoto.png)
+
+My name is Briana Maximino. I am a Business Administration student with a concentration in Marketing Management at Cal Poly Pomona.
+
+## Career Aspiration
+
+My career goal is to work in marketing, especially in brand strategy, digital marketing, or sports marketing.
+
+## Skills
+
+-   Communication
+-   Teamwork
+-   Organization
+-   Marketing strategy
+-   Data visualization
+-   Quarto
+-   R
+
+## Education
+
+California State Polytechnic University, Pomona\
+B.S. in Business Administration\
+Concentration in Marketing Management

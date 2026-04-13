@@ -1,0 +1,27 @@
+---
+title: "Essay on Shiny Live"
+---
+
+# What is Shinylive?
+
+Shinylive is a way to run Shiny apps directly in a web browser without needing a separate server.
+
+# How Shinylive is Different
+
+A traditional Shiny app runs on a server, while Shinylive runs in the browser.
+
+# Pros of Shinylive
+
+Shinylive is easier to publish, easier to share, and works well for simple class projects.
+
+# Cons of Shinylive
+
+It may not work as well for large or more complex apps. Some features work better in traditional Shiny apps.
+
+# Shiny vs Shinylive
+
+Traditional Shiny is better for more complex apps, but Shinylive is easier for simple sharing and website publishing.
+
+# Conclusion
+
+Shinylive is a helpful tool for making lightweight interactive apps that run directly in the browser.
